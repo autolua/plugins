@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_create">初始化</string>
+    <string name="btn_destroy">销毁</string>
+    <string name="btn_greet">Greet</string>
+    <string name="btn_add">Add(1,2)</string>
+    <string name="btn_greet_native">GreetNative</string>
+    <string name="btn_add_native">AddNative(10,20)</string>
+    <string name="btn_clear">清空</string>
+
+    <string name="log_on_create">onCreate 成功</string>
+    <string name="log_on_destroy">onDestroy 成功</string>
+    <string name="log_not_created">插件未初始化</string>
+    <string name="log_greet">Greet = %s</string>
+    <string name="log_add">Add(1,2) = %d</string>
+    <string name="log_greet_native">GreetNative = %s</string>
+    <string name="log_add_native">AddNative(10,20) = %d</string>
+    <string name="log_err">%s 失败: %s</string>
+</resources>
