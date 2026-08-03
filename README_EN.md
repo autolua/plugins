@@ -24,12 +24,13 @@ public class PluginEntry implements IAutoLuaPlugin {
 
 ### 2. Config
 
-`plugin.json` (id / version / entry required, others optional):
+`plugin.json` (id / version / versionCode / entry required, others optional):
 
 ```json
 {
     "id": "com.example.hello",           // unique id, Lua: require("plugin.<id>")
     "version": "1.0.0",                  // semver
+    "versionCode": 1,                    // integer version, used for comparison & directory naming
     "entry": "com.autolua.plugin.PluginEntry",  // IAutoLuaPlugin impl class
     "name": "Hello Plugin",              // display name
     "description": "A sample plugin"     // description

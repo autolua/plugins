@@ -1,6 +1,7 @@
 {
     "id": "com.example.hello",
     "version": "1.0.0",
+    "versionCode": 1,
     "entry": "com.autolua.plugin.PluginEntry",
     "name": "Hello Plugin",
     "description": "AutoLua 示例插件",

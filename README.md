@@ -24,12 +24,13 @@ public class PluginEntry implements IAutoLuaPlugin {
 
 ### 2. 配置
 
-`plugin.json`（id / version / entry 必填，其余可选）：
+`plugin.json`（id / version / versionCode / entry 必填，其余可选）：
 
 ```json
 {
     "id": "com.example.hello",           // 全局唯一标识，Lua require("plugin.<id>")
     "version": "1.0.0",                  // 语义化版本
+    "versionCode": 1,                    // 整数版本号，用于版本比较与目录命名
     "entry": "com.autolua.plugin.PluginEntry",  // IAutoLuaPlugin 实现类
     "name": "Hello Plugin",              // 显示名称
     "description": "示例插件"             // 功能描述
